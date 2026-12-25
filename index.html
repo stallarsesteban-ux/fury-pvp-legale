@@ -172,7 +172,7 @@
  packBackdrop.addEventListener('click',hidePack);
  addPack.addEventListener('click',()=>{
   count.textContent='1';
-  cartContents.innerHTML='<article class="cart-line-item"><span class="cart-line-thumb" aria-hidden="true"></span><span class="cart-line-copy"><strong>PACK RED SHADOW</strong><small>Audi RS3 · Tenue · 50 kits · Plaque FURY</small><em>Prix à définir</em></span><span class="cart-line-qty">× 1</span></article>';
+  cartContents.innerHTML='<div class="cart-added-banner"><span>✓</span><strong>RED SHADOW AJOUTÉ AU PANIER</strong></div><article class="cart-line-item"><span class="cart-line-thumb" role="img" aria-label="Audi RS3 noire"></span><span class="cart-line-copy"><strong>PACK RED SHADOW</strong><small>Audi RS3 · Tenue exclusive · 50 kits · Plaque personnalisée</small><em>Prix à définir</em></span><span class="cart-line-side"><b>× 1</b><button type="button" class="cart-remove-item" id="removeRedShadow">RETIRER</button></span></article>'; const remove=document.getElementById('removeRedShadow'); remove.addEventListener('click',()=>{count.textContent='0';cartContents.innerHTML='<span class="cart-empty-icon">🛒</span><h3>TON PANIER EST VIDE</h3><p>Les articles que tu ajouteras apparaîtront ici.</p>'});
   hidePack();openCart();
  });
  document.addEventListener('keydown',e=>{if(e.key==='Escape')hidePack()});
