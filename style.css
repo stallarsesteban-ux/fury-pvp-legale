@@ -304,3 +304,53 @@ button,a{font:inherit}button{color:inherit;cursor:pointer}
  .cart-line-copy strong{font-size:11px}
  .cart-line-copy small{font-size:9px}
 }
+
+/* RED SHADOW : visuel de pack complet, pas une simple photo automobile */
+.pack-card-image,.pack-modal-image{
+ position:relative;overflow:hidden;padding:0!important;
+ background:#090609!important;
+}
+.pack-card-image:before,.pack-card-image:after,
+.pack-modal-image:before,.pack-modal-image:after{content:none!important}
+.redshadow-visual{
+ position:absolute;inset:0;display:grid;grid-template-columns:1.45fr 1fr;
+ gap:0;background:
+ radial-gradient(ellipse at 18% 45%,rgba(185,0,25,.34),transparent 55%),
+ linear-gradient(125deg,#16070b 0%,#08080b 70%);
+}
+.rs-car{
+ display:flex;align-items:flex-end;justify-content:flex-start;
+ padding:14px;color:#fff;font-size:clamp(26px,4vw,48px);
+ font-weight:1000;font-style:italic;letter-spacing:-.06em;
+ text-shadow:0 3px 18px #000,2px 2px 0 #d51c32;
+ background:
+ linear-gradient(0deg,rgba(0,0,0,.6),transparent 55%),
+ url("https://upload.wikimedia.org/wikipedia/commons/1/11/Black_Audi_RS3_fr_2011.jpg") center/cover no-repeat;
+}
+.rs-side{
+ display:flex;flex-direction:column;justify-content:center;align-items:flex-start;
+ gap:clamp(7px,1.1vw,13px);padding:clamp(10px,2vw,22px);
+ border-left:1px solid rgba(255,45,65,.45);
+ background:linear-gradient(145deg,rgba(36,5,12,.96),rgba(7,7,10,.98));
+}
+.rs-side b{
+ color:#fff;font-size:clamp(20px,3.2vw,38px);font-weight:1000;
+ font-style:italic;line-height:.86;letter-spacing:-.04em;
+ text-shadow:2px 2px 0 #d51c32;
+}
+.rs-side i{
+ display:block;width:100%;padding:7px 8px;border:1px solid rgba(255,54,75,.34);
+ border-radius:4px;background:rgba(255,255,255,.035);
+ color:#f1e9ec;font-size:clamp(8px,.9vw,11px);font-style:normal;
+ font-weight:800;letter-spacing:.08em;
+}
+.redshadow-large .rs-car{font-size:clamp(38px,5vw,68px);padding:24px}
+.redshadow-large .rs-side{padding:clamp(16px,2.5vw,30px);gap:clamp(12px,1.8vw,20px)}
+.redshadow-large .rs-side b{font-size:clamp(30px,4vw,52px)}
+.redshadow-large .rs-side i{font-size:clamp(10px,1.1vw,13px);padding:10px}
+.pack-modal-image{min-height:390px}
+@media(max-width:520px){
+ .redshadow-visual{grid-template-columns:1.1fr 1fr}
+ .rs-side{padding:8px;gap:7px}
+ .rs-side i{font-size:8px;padding:6px}
+}
