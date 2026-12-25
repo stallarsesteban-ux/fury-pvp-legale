@@ -20,7 +20,7 @@ main{min-height:100vh}
 .view.active{display:block}
 .home{position:relative;min-height:100vh;height:100svh;overflow:hidden;display:none!important;padding-top:74px}
 .home.active{display:flex!important;align-items:center;justify-content:center}
-.hero-bg{position:absolute;inset:0;background-image:url('assets/fury-hero.svg');background-size:cover;background-position:center 55%;transform:scale(1.015)}
+.hero-bg{position:absolute;inset:0;background-image:url('assets/fury-hero.svg?v=3');background-size:cover;background-position:center 50%;transform:scale(1.015)}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.28),rgba(0,0,0,.08) 50%,rgba(0,0,0,.2)),linear-gradient(0deg,rgba(0,0,0,.6),transparent 35%,rgba(0,0,0,.18))}
 .hero-content{position:relative;z-index:2;width:min(100%,1000px);padding:110px 24px 75px;text-align:center;display:flex;align-items:center;flex-direction:column}
 .hero-emblem{font-size:72px;line-height:.8;color:var(--red);text-shadow:0 0 25px rgba(239,35,60,.35);margin-bottom:14px}
