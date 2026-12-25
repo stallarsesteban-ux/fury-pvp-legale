@@ -52,7 +52,7 @@
 
  <section class="page catalog-page scroll-page" data-view="packs">
   <div class="page-topline"><span>CATÉGORIE 03</span><span>FURY PVP / STORE</span></div>
-  <div class="page-heading"><p class="eyebrow">OFFRES GROUPÉES</p><h1>PACKS <em>FURY</em></h1><p>Cette catégorie sera complétée plus tard.</p></div>
+  <div class="page-heading"><p class="eyebrow">OFFRES GROUPÉES</p><h1>PACKS <em>FURY</em></h1><p>Découvre les packs disponibles sur Fury PVP.</p></div>
   <div class="pack-grid">
    <button class="pack-card" id="openRedShadow" type="button" aria-haspopup="dialog">
     <span class="pack-card-image" role="img" aria-label="Voiture sportive noire dans une ambiance rouge et noire"></span>
@@ -66,7 +66,7 @@
    <div class="pack-modal-details">
     <span class="pack-card-tag">PACK EXCLUSIF FURY PVP</span>
     <h2 id="redShadowTitle">RED SHADOW</h2>
-    <p class="pack-modal-intro">Un pack complet aux couleurs noir et rouge, pensé autour d'un style sportif et exclusif.</p>
+    <p class="pack-modal-intro">Un pack complet au style noir et rouge, avec véhicule, tenue et bonus.</p>
     <h3>CONTENU DU PACK</h3>
     <ul>
      <li>Audi RS3 import noir et rouge</li>
@@ -172,7 +172,7 @@
  packBackdrop.addEventListener('click',hidePack);
  addPack.addEventListener('click',()=>{
   count.textContent='1';
-  cartContents.innerHTML='<span class="cart-empty-icon">✓</span><h3>RED SHADOW</h3><p>Audi RS3 • Tenue complète • 50 kits • Plaque FURY</p><p class="cart-item-note">Prix à définir — achat non activé</p>';
+  cartContents.innerHTML='<article class="cart-line-item"><span class="cart-line-thumb" aria-hidden="true"></span><span class="cart-line-copy"><strong>PACK RED SHADOW</strong><small>Audi RS3 · Tenue · 50 kits · Plaque FURY</small><em>Prix à définir</em></span><span class="cart-line-qty">× 1</span></article>';
   hidePack();openCart();
  });
  document.addEventListener('keydown',e=>{if(e.key==='Escape')hidePack()});
