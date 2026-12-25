@@ -26,9 +26,18 @@
  <section class="page home-page active" data-view="accueil">
   <div class="home-shade"></div>
   <div class="home-content">
-   <h1>FURY <em>PVP</em></h1>
+   <div class="hero-crown" aria-hidden="true">♛</div>
+   <h1><span>FURY</span> <em>PVP</em></h1>
+   <div class="hero-divider"><i></i><strong>BOUTIQUE OFFICIELLE</strong><i></i></div>
+   <p class="home-subtitle">Améliorez votre expérience sur notre serveur</p>
+   <button class="hero-cta" id="discoverStore" type="button">Découvrir la boutique <span>›</span></button>
+   <div class="home-benefits">
+    <div class="home-benefit"><span>✦</span><strong>BOUTIQUE OFFICIELLE</strong><small>L'univers Fury PVP</small></div>
+    <div class="home-benefit"><span>◈</span><strong>PACKS EXCLUSIFS</strong><small>Des collections à découvrir</small></div>
+    <div class="home-benefit"><span>✓</span><strong>SUPPORT COMMUNAUTAIRE</strong><small>Une équipe à votre écoute</small></div>
+   </div>
   </div>
-  <div class="home-footer"><span>FURY PVP / OFFICIAL STORE</span><span>01 — 06</span></div>
+  <div class="home-footer"><span>FURY PVP / OFFICIAL STORE</span><span>WELCOME TO FURY</span></div>
  </section>
 
  <section class="page catalog-page scroll-page" data-view="armes">
@@ -124,6 +133,8 @@
  };
  buttons.forEach(b=>b.addEventListener('click',e=>{e.preventDefault();show(b.dataset.page)}));
  show('accueil');
+ const discover=document.getElementById('discoverStore');
+ discover.addEventListener('click',()=>show('packs'));
 
  // Panier : ouverture/fermeture du panneau et compteur.
  const panel=document.getElementById('cartPanel');
