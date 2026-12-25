@@ -94,6 +94,39 @@
  };
  buttons.forEach(b=>b.addEventListener('click',e=>{e.preventDefault();show(b.dataset.page)}));
  show('accueil');
+
+ // Panier : ouverture/fermeture du panneau et compteur.
+ const panel=document.getElementById('cartPanel');
+ const backdrop=document.getElementById('cartBackdrop');
+ const toggle=document.getElementById('cartToggle');
+ const close=document.getElementById('cartClose');
+ const count=document.getElementById('cartCount');
+ const openCart=()=>{
+  panel.classList.add('open');backdrop.classList.add('open');
+  panel.setAttribute('aria-hidden','false');toggle.setAttribute('aria-expanded','true');
+ };
+ const closeCart=()=>{
+  panel.classList.remove('open');backdrop.classList.remove('open');
+  panel.setAttribute('aria-hidden','true');toggle.setAttribute('aria-expanded','false');
+ };
+ toggle.addEventListener('click',openCart);
+ close.addEventListener('click',closeCart);
+ backdrop.addEventListener('click',closeCart);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
+
+ // Le panier est prêt à recevoir les articles quand les achats seront activés.
+ const creatorInput=document.getElementById('creatorCode');
+ const creatorFeedback=document.getElementById('creatorFeedback');
+ document.getElementById('applyCreator').addEventListener('click',()=>{
+  const code=creatorInput.value.trim();
+  creatorFeedback.textContent=code
+   ? 'Code « '+code+' » saisi. La vérification sera activée à l’ouverture des achats.'
+   : 'Entre un code créateur avant de valider.';
+ });
+ creatorInput.addEventListener('keydown',e=>{
+  if(e.key==='Enter')document.getElementById('applyCreator').click();
+ });
+ count.textContent='0';
 })();
 </script>
 </body></html>
