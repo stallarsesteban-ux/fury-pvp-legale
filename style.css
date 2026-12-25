@@ -104,3 +104,34 @@ button,a{font:inherit}button{color:inherit;cursor:pointer}
 .creator-code>p{margin:10px 0 0;color:#938d98;font-size:10px;line-height:1.5}
 @media(max-width:1000px){.header-actions{gap:10px}.header-status{display:none}.cart-toggle{padding:10px 12px}}
 @media(max-width:650px){.site-header{display:flex;align-items:center;justify-content:space-between;min-height:52px;height:52px;padding:0 12px}.site-nav{position:absolute;top:52px;left:0;right:0;height:36px;padding:0 10px;background:#09090df2}.site-header{margin-bottom:36px}.header-actions{margin-left:auto}.cart-toggle{font-size:8px;padding:8px 9px;gap:6px}.cart-icon{font-size:12px}.store-main{height:calc(100dvh - 88px)}.home-content{top:48%;bottom:auto;padding:0}.home-content h1{font-size:clamp(58px,17vw,90px)}.home-content .eyebrow{font-size:8px}.home-subtitle{font-size:9px;letter-spacing:.2em}.cart-panel{padding:24px 18px}}
+
+/* FINAL HOME — fond visible comme sur la maquette Fury PVP */
+.store-main{
+  background-color:#08090d;
+  background-image:url("assets/fury-city.jpg?v=3");
+  background-position:center center;
+  background-size:cover;
+  background-repeat:no-repeat;
+}
+.store-main:before{
+  background:linear-gradient(90deg,rgba(4,4,8,.18),rgba(4,4,8,.04) 48%,rgba(4,4,8,.18)),
+             linear-gradient(0deg,rgba(4,4,8,.20),transparent 35%,rgba(4,4,8,.12));
+}
+.home-page{background:transparent!important}
+.home-shade{background:transparent!important}
+.home-content{display:none!important}
+.home-footer{display:none!important}
+.site-header{
+  background:rgba(7,7,11,.88);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(237,48,59,.28);
+}
+.site-nav button.active:after{height:3px;box-shadow:0 0 16px rgba(237,48,59,.85)}
+.header-status{color:#d2cbd2}
+.cart-toggle{box-shadow:0 0 18px rgba(237,48,59,.12)}
+.page:not(.home-page){background:rgba(7,7,11,.58)}
+.page:not(.home-page) .page-topline{border-color:rgba(255,255,255,.18)}
+@media(max-width:650px){
+  .store-main{background-position:center center}
+  .site-header{background:rgba(7,7,11,.94)}
+}
