@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10070b"/><stop offset=".52" stop-color="#250710"/><stop offset="1" stop-color="#050609"/></linearGradient>
+ <radialGradient id="red"><stop stop-color="#ef233c" stop-opacity=".6"/><stop offset="1" stop-color="#ef233c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#44404a"/><stop offset=".45" stop-color="#17171d"/><stop offset="1" stop-color="#050507"/></linearGradient>
+ <linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#34313a"/><stop offset=".5" stop-color="#111116"/><stop offset="1" stop-color="#050507"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
+</defs>
+<rect width="1600" height="900" fill="url(#bg)"/>
+<ellipse cx="360" cy="600" rx="430" ry="260" fill="url(#red)"/>
+<ellipse cx="1240" cy="450" rx="360" ry="260" fill="url(#red)"/>
+<path d="M0 560L130 440 250 510 380 350 500 500 650 390 790 510 930 390 1080 500 1220 340 1380 500 1510 390 1600 460V900H0Z" fill="#09090d"/>
+<g fill="#171017" stroke="#51111e" stroke-width="3" opacity=".9">
+ <path d="M720 560V300h105v-85h95v345z"/><path d="M900 560V170h100v-70h105v460z"/><path d="M1100 560V300h95v-90h110v350z"/><path d="M1330 560V380h110v-70h100v250z"/>
+</g>
+<g fill="#fa324c" opacity=".7"><path d="M920 165h75v8h-75zm210 125h95v7h-95zm190 75h80v7h-80z"/></g>
+<path d="M0 690Q800 640 1600 690V900H0Z" fill="#050508"/>
+<path d="M0 720Q800 680 1600 720" fill="none" stroke="#e51c39" stroke-width="5" opacity=".7"/>
+<ellipse cx="450" cy="775" rx="360" ry="65" fill="#e51c39" opacity=".22" filter="url(#shadow)"/>
+<!-- sports car -->
+<g transform="translate(70 520)">
+ <path d="M25 185L75 117Q125 92 230 82L325 20Q395 -2 500 28L605 99 700 128Q745 148 755 195L735 230H20Z" fill="#050609" stroke="#5b1826" stroke-width="8"/>
+ <path d="M250 85L340 30Q410 9 492 37L572 103Z" fill="url(#metal)" stroke="#33131c" stroke-width="7"/>
+ <path d="M355 32L340 92M495 38L520 103" stroke="#08080b" stroke-width="8"/>
+ <path d="M35 175Q220 145 390 163Q565 177 740 168" fill="none" stroke="#f02a45" stroke-width="7"/>
+ <path d="M35 185L135 184M630 180L738 176" stroke="#ff344f" stroke-width="14" stroke-linecap="round"/>
+ <circle cx="170" cy="220" r="54" fill="#030305" stroke="#45414a" stroke-width="13"/><circle cx="170" cy="220" r="19" fill="#77717a"/>
+ <circle cx="610" cy="220" r="54" fill="#030305" stroke="#45414a" stroke-width="13"/><circle cx="610" cy="220" r="19" fill="#77717a"/>
+</g>
+<!-- outfit display -->
+<g transform="translate(900 230)">
+ <path d="M145 65Q185 28 225 65L260 92 310 125 278 205 252 190 268 400H95L112 190 85 205 55 125 110 92Z" fill="url(#cloth)" stroke="#a51a30" stroke-width="7"/>
+ <path d="M145 65Q185 120 225 65L215 35Q185 8 155 35Z" fill="#08080b" stroke="#5b1b29" stroke-width="6"/>
+ <path d="M150 90L185 125 220 90" fill="none" stroke="#e62a43" stroke-width="5"/>
+ <path d="M185 125V270" stroke="#4b1822" stroke-width="4"/>
+ <path d="M95 400L80 485H170L185 400 200 485H290L268 400" fill="#101015" stroke="#a51a30" stroke-width="6"/>
+ <text x="185" y="220" fill="#f3e9ec" font-family="Arial,sans-serif" font-size="28" font-weight="900" text-anchor="middle" letter-spacing="4">RS</text>
+</g>
+<!-- med kits and bonus case -->
+<g transform="translate(1260 540)">
+ <rect x="0" y="45" width="245" height="165" rx="14" fill="#111217" stroke="#a51a30" stroke-width="7"/>
+ <rect x="78" y="15" width="90" height="38" rx="8" fill="#202027" stroke="#a51a30" stroke-width="6"/>
+ <rect x="96" y="85" width="55" height="82" rx="5" fill="#e9e7e8"/>
+ <path d="M123 99V153M105 126H141" stroke="#e51d3a" stroke-width="12"/>
+ <rect x="25" y="75" width="40" height="110" rx="5" fill="#26242b"/>
+ <rect x="180" y="75" width="40" height="110" rx="5" fill="#26242b"/>
+ <text x="122" y="240" fill="#f1e8eb" font-family="Arial,sans-serif" font-size="20" font-weight="900" text-anchor="middle" letter-spacing="3">FURY KIT</text>
+</g>
+<g opacity=".8" fill="#f32845"><circle cx="760" cy="180" r="5"/><circle cx="820" cy="240" r="3"/><circle cx="690" cy="300" r="4"/><circle cx="1150" cy="180" r="4"/><circle cx="1450" cy="270" r="4"/></g>
+</svg>
