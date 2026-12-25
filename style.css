@@ -241,3 +241,66 @@ button,a{font:inherit}button{color:inherit;cursor:pointer}
 .cart-line-copy em{font-size:10px;font-style:normal;color:#ff4658}
 .cart-line-qty{font-size:12px;color:#fff;font-weight:800;white-space:nowrap}
 @media(max-width:420px){.cart-line-thumb{flex-basis:54px;height:50px}.cart-line-copy strong{font-size:11px}}
+/* Image correcte du pack : vraie Audi RS3 noire, photo haute definition */
+.pack-card-image,.pack-modal-image,.cart-line-thumb{
+ background-image:
+  linear-gradient(135deg,rgba(65,0,10,.16),rgba(0,0,0,.10)),
+  url("https://upload.wikimedia.org/wikipedia/commons/1/11/Black_Audi_RS3_fr_2011.jpg")!important;
+ background-position:center 55%!important;
+ background-size:cover!important;
+}
+.pack-card-image{aspect-ratio:16/10}
+.pack-modal-image{background-position:center 55%!important}
+.pack-modal-image:before{
+ content:"Photo : Matti Blume / Wikimedia Commons — CC BY-SA 3.0";
+ position:absolute;left:10px;bottom:8px;z-index:2;
+ color:#fff;background:rgba(0,0,0,.68);padding:4px 7px;border-radius:4px;
+ font-size:9px;font-weight:500;font-style:normal;text-shadow:none;
+}
+.pack-modal-image:after{z-index:1}
+
+/* Panier : bandeau de confirmation + vraie carte produit horizontale */
+#cartContents.cart-empty:has(.cart-line-item){
+ display:flex!important;flex:1 1 auto!important;flex-direction:column!important;
+ align-items:stretch!important;justify-content:flex-start!important;
+ gap:14px!important;text-align:left!important;width:100%!important;
+ padding:20px 0!important;min-height:0;
+}
+.cart-added-banner{
+ display:flex;align-items:center;gap:10px;width:100%;
+ padding:12px 14px;border:1px solid rgba(50,190,120,.38);
+ border-radius:8px;background:linear-gradient(90deg,rgba(24,110,68,.2),rgba(12,40,28,.22));
+ color:#e9fff2;font-size:11px;letter-spacing:.06em;
+}
+.cart-added-banner span{
+ display:grid;place-items:center;width:22px;height:22px;flex:0 0 22px;
+ border-radius:50%;background:#1d9b61;color:#fff;font-weight:900;font-size:14px;
+}
+.cart-line-item{
+ display:grid!important;grid-template-columns:104px minmax(0,1fr) auto;
+ align-items:center!important;gap:13px!important;width:100%!important;
+ padding:12px!important;border:1px solid rgba(237,48,59,.58)!important;
+ border-radius:10px!important;background:linear-gradient(110deg,#211015,#111014 70%)!important;
+ box-shadow:0 8px 24px rgba(0,0,0,.24),inset 3px 0 0 #ed303b;
+}
+.cart-line-thumb{
+ display:block;width:104px;height:82px;min-width:104px;border-radius:6px;
+ border:1px solid rgba(255,255,255,.12);background-position:center 55%!important;
+}
+.cart-line-copy{display:flex;flex-direction:column;gap:6px;min-width:0}
+.cart-line-copy strong{font-size:13px;line-height:1.25;color:#fff;letter-spacing:.05em}
+.cart-line-copy small{font-size:10px;line-height:1.45;color:#c2bac2}
+.cart-line-copy em{font-size:11px;font-style:normal;color:#ff6977;font-weight:700}
+.cart-line-side{display:flex;flex-direction:column;align-items:flex-end;justify-content:space-between;gap:14px;height:100%}
+.cart-line-side b{font-size:13px;color:#fff}
+.cart-remove-item{
+ border:0;background:transparent;color:#ff6977;font-size:9px;font-weight:800;
+ letter-spacing:.08em;padding:5px 0;cursor:pointer
+}
+.cart-remove-item:hover{color:#fff}
+@media(max-width:430px){
+ .cart-line-item{grid-template-columns:78px minmax(0,1fr) auto;gap:9px!important;padding:9px!important}
+ .cart-line-thumb{width:78px;height:70px;min-width:78px}
+ .cart-line-copy strong{font-size:11px}
+ .cart-line-copy small{font-size:9px}
+}
