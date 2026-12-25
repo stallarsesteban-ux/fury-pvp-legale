@@ -16,13 +16,18 @@
   <button data-page="vip">VIP</button>
   <button data-page="furycoins">Fury Coins</button>
  </nav>
- <span class="header-status"><i></i> BOUTIQUE OFFICIELLE</span>
+ <div class="header-actions">
+  <span class="header-status"><i></i> BOUTIQUE OFFICIELLE</span>
+  <button class="cart-toggle" id="cartToggle" aria-expanded="false" aria-controls="cartPanel"><span class="cart-icon">🛒</span> PANIER <b id="cartCount">0</b></button>
+ </div>
 </header>
 <main class="store-main">
  <section class="page home-page active" data-view="accueil">
   <div class="home-shade"></div>
   <div class="home-content">
-   <p class="eyebrow"><span></span> FURY PVP · OFFICIAL STORE</p>
+   <p class="eyebrow"><span></span> BIENVENUE DANS L'ARÈNE</p>
+   <h1>FURY <em>PVP</em></h1>
+   <p class="home-subtitle">TON UNIVERS. TON COMBAT. TON SERVEUR.</p>
   </div>
   <div class="home-footer"><span>FURY PVP / OFFICIAL STORE</span><span>01 — 06</span></div>
  </section>
@@ -66,6 +71,12 @@
   <p class="coin-note">Aucun achat n'est activé pour le moment. Les prix et modalités seront affichés clairement avant l'ouverture de la boutique.</p>
  </section>
 </main>
+<aside class="cart-panel" id="cartPanel" aria-hidden="true">
+ <div class="cart-panel-head"><div><span class="eyebrow">FURY PVP / STORE</span><h2>TON PANIER</h2></div><button class="cart-close" id="cartClose" aria-label="Fermer le panier">×</button></div>
+ <div class="cart-empty"><span class="cart-empty-icon">🛒</span><h3>TON PANIER EST VIDE</h3><p>Les articles que tu ajouteras apparaîtront ici.</p></div>
+ <div class="creator-code"><label for="creatorCode">CODE CRÉATEUR</label><div class="creator-input-row"><input id="creatorCode" type="text" maxlength="24" placeholder="Entre ton code"><button id="applyCreator">OK</button></div><p id="creatorFeedback">Tu peux saisir ton code ici. Sa validation sera connectée à la boutique.</p></div>
+</aside>
+<div class="cart-backdrop" id="cartBackdrop"></div>
 <footer class="site-legal"><a href="conditions.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a></footer>
 <script>
 (() => {
