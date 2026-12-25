@@ -2,188 +2,155 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#09090d"><meta name="description" content="Boutique officielle Fury PVP">
-<title>Fury PVP — Boutique</title><link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#08080b">
+<meta name="description" content="Fury PVP — boutique officielle">
+<title>FURY PVP — Boutique officielle</title>
+<link rel="stylesheet" href="style.css">
 </head>
-<body class="store">
-<header class="site-header">
- <a class="site-logo" href="#" data-page="accueil"><span class="logo-mark">F</span><span>FURY <b>PVP</b></span></a>
- <nav class="site-nav" aria-label="Navigation boutique">
+<body>
+<header class="header">
+ <a class="brand" href="#" data-page="accueil"><span class="brand-mark">F</span><span>FURY <b>PVP</b></span></a>
+ <nav class="nav" aria-label="Navigation principale">
   <button class="active" data-page="accueil">Accueil</button>
   <button data-page="armes">Armes</button>
   <button data-page="vehicules">Véhicules</button>
   <button data-page="tenues">Tenues</button>
   <button data-page="packs">Packs</button>
   <button data-page="vip">VIP</button>
-  <button data-page="furycoins">Coin</button>
+  <button data-page="coin">Coin</button>
  </nav>
- <div class="header-actions">
-  <span class="header-status"><i></i> BOUTIQUE OFFICIELLE</span>
-  <button class="cart-toggle" id="cartToggle" aria-expanded="false" aria-controls="cartPanel"><span class="cart-icon">🛒</span> PANIER <b id="cartCount">0</b></button>
- </div>
+ <button class="cart-trigger" id="cartOpen"><span>▣</span> PANIER <b id="cartCount">0</b></button>
 </header>
-<main class="store-main">
- <section class="page home-page active" data-view="accueil">
-  <div class="home-shade"></div>
-  <div class="home-content">
-   <div class="hero-crown" aria-hidden="true">♛</div>
+
+<main>
+ <section class="view home active" data-view="accueil">
+  <div class="hero-bg"></div><div class="hero-overlay"></div>
+  <div class="hero-content">
+   <div class="hero-emblem" aria-hidden="true">♛</div>
    <h1><span>FURY</span> <em>PVP</em></h1>
-   <div class="hero-divider"><i></i><strong>BOUTIQUE OFFICIELLE</strong><i></i></div>
-   <p class="home-subtitle">Améliorez votre expérience sur notre serveur</p>
-   <div class="home-benefits">
-    <div class="home-benefit"><span>✦</span><strong>BOUTIQUE OFFICIELLE</strong><small>L'univers Fury PVP</small></div>
-    <div class="home-benefit"><span>✓</span><strong>SUPPORT 24/24</strong><small>Une équipe disponible</small></div>
-    <div class="home-benefit"><span>◇</span><strong>QUALITÉ GARANTIE</strong><small>Une sélection soignée</small></div>
+   <div class="hero-subline"><i></i><strong>BOUTIQUE OFFICIELLE</strong><i></i></div>
+   <p class="hero-description">Améliorez votre expérience sur notre serveur</p>
+   <div class="benefits">
+    <div class="benefit"><span class="benefit-icon">ϟ</span><strong>PAIEMENT SÉCURISÉ</strong><small>Transactions protégées</small></div>
+    <div class="benefit"><span class="benefit-icon">✓</span><strong>SUPPORT 24/24</strong><small>Une équipe disponible</small></div>
+    <div class="benefit"><span class="benefit-icon">◇</span><strong>QUALITÉ GARANTIE</strong><small>Une sélection soignée</small></div>
    </div>
   </div>
-  <div class="home-footer"><span>FURY PVP / OFFICIAL STORE</span><span>WELCOME TO FURY</span></div>
+  <div class="hero-bottom"><span>FURY PVP / OFFICIAL STORE</span><span>WELCOME TO FURY</span></div>
  </section>
 
- <section class="page catalog-page scroll-page" data-view="armes">
-  <div class="page-topline"><span>CATÉGORIE 01</span><span>FURY PVP / STORE</span></div>
-  <div class="page-heading"><p class="eyebrow">ÉQUIPEMENT</p><h1>ARMES <em>& ÉQUIPEMENT</em></h1><p>La catégorie sera présentée ici lorsque le contenu de la boutique sera finalisé.</p></div>
-  <div class="empty-state"><div class="empty-mark">F</div><div><h2>CATALOGUE EN PRÉPARATION</h2><p>Les informations officielles seront ajoutées à cette page avant l'ouverture de la boutique.</p></div></div>
+ <section class="view catalog" data-view="armes">
+  <div class="catalog-top"><span>FURY PVP / STORE</span><span>CATÉGORIE 01</span></div>
+  <p class="eyebrow">CATALOGUE</p><h2>ARMES <em>& ÉQUIPEMENT</em></h2>
+  <p class="intro">Cette rubrique sera organisée avec les informations autorisées du serveur.</p>
+  <div class="coming"><span>F</span><div><b>CATALOGUE EN PRÉPARATION</b><small>Les informations seront ajoutées avant l'ouverture de la boutique.</small></div></div>
  </section>
-
- <section class="page catalog-page scroll-page" data-view="vehicules">
-  <div class="page-topline"><span>CATÉGORIE 02</span><span>FURY PVP / STORE</span></div>
-  <div class="page-heading"><p class="eyebrow">GARAGE</p><h1>VÉHICULES <em>& COLLECTION</em></h1><p>Retrouve ici les véhicules proposés sur Fury PVP.</p></div>
-  <div class="empty-state"><div class="empty-mark">F</div><div><h2>GARAGE EN PRÉPARATION</h2><p>Les modèles, visuels et informations seront ajoutés après validation du catalogue.</p></div></div>
+ <section class="view catalog" data-view="vehicules">
+  <div class="catalog-top"><span>FURY PVP / STORE</span><span>CATÉGORIE 02</span></div>
+  <p class="eyebrow">GARAGE</p><h2>VÉHICULES <em>& COLLECTION</em></h2>
+  <p class="intro">Retrouve les véhicules proposés sur Fury PVP.</p>
+  <div class="coming"><span>F</span><div><b>GARAGE EN PRÉPARATION</b><small>Les véhicules et leurs visuels seront ajoutés ici.</small></div></div>
  </section>
-
- 
- <section class="page catalog-page scroll-page" data-view="tenues">
-  <div class="page-topline"><span>CATÉGORIE 04</span><span>FURY PVP / STORE</span></div>
-  <div class="page-heading"><p class="eyebrow">COLLECTIONS</p><h1>TENUES <em>& STYLE</em></h1><p>Retrouve ici les collections de tenues proposées sur Fury PVP.</p></div>
-  <div class="empty-state"><div class="empty-mark">F</div><div><h2>COLLECTION EN PRÉPARATION</h2><p>Les tenues et leurs visuels seront ajoutés ici après validation.</p></div></div>
+ <section class="view catalog" data-view="tenues">
+  <div class="catalog-top"><span>FURY PVP / STORE</span><span>CATÉGORIE 03</span></div>
+  <p class="eyebrow">COLLECTIONS</p><h2>TENUES <em>& STYLE</em></h2>
+  <p class="intro">Découvre les collections de tenues Fury PVP.</p>
+  <div class="coming"><span>F</span><div><b>COLLECTION EN PRÉPARATION</b><small>Les tenues et leurs visuels seront ajoutés ici.</small></div></div>
  </section>
-
- <section class="page catalog-page scroll-page" data-view="packs">
-  <div class="page-topline"><span>CATÉGORIE 03</span><span>FURY PVP / STORE</span></div>
-  <div class="page-heading"><p class="eyebrow">OFFRES GROUPÉES</p><h1>PACKS <em>FURY</em></h1><p>Découvre les packs disponibles sur Fury PVP.</p></div>
-  <div class="pack-grid">
-   <button class="pack-card" id="openRedShadow" type="button" aria-haspopup="dialog">
-    <span class="pack-card-image" role="img" aria-label="Visuel du pack Red Shadow avec voiture, tenue et bonus"><span class="redshadow-visual"><span class="rs-car">RS3</span><span class="rs-side"><b>RED<br/>SHADOW</b><i>TENUE EXCLUSIVE</i><i>50 KITS</i><i>BONUS FURY</i></span></span></span>
-    <span class="pack-card-info"><span class="pack-card-tag">PACK EXCLUSIF</span><strong>RED SHADOW</strong><small>Audi RS3 • Tenue exclusive • Bonus</small><b class="pack-card-link">DÉCOUVRIR LE PACK ↗</b></span>
+ <section class="view catalog" data-view="packs">
+  <div class="catalog-top"><span>FURY PVP / STORE</span><span>CATÉGORIE 04</span></div>
+  <p class="eyebrow">OFFRES GROUPÉES</p><h2>PACKS <em>FURY</em></h2>
+  <p class="intro">Des offres regroupées pensées pour l'univers Fury PVP.</p>
+  <div class="product-grid">
+   <button class="product-card" id="openRedShadow" type="button">
+    <span class="product-art"><img src="assets/red-shadow.svg" alt="Illustration du pack Red Shadow : voiture, tenue et kits de réanimation"></span>
+    <span class="product-info"><span class="product-tag">PACK EXCLUSIF</span><b>RED SHADOW</b><small>Audi RS3 · Tenue complète · Bonus</small><span class="product-link">VOIR LE PACK <b>↗</b></span></span>
    </button>
   </div>
-  <div class="pack-modal-backdrop" id="packModalBackdrop"></div>
-  <section class="pack-modal" id="redShadowModal" role="dialog" aria-modal="true" aria-labelledby="redShadowTitle" aria-hidden="true">
-   <button class="pack-modal-close" id="closeRedShadow" type="button" aria-label="Fermer">×</button>
-   <div class="pack-modal-image" role="img" aria-label="Présentation du pack Red Shadow"><div class="redshadow-visual redshadow-large"><span class="rs-car">RS3</span><span class="rs-side"><b>RED<br/>SHADOW</b><i>TENUE EXCLUSIVE</i><i>50 KITS DE RÉANIMATION</i><i>PLAQUE FURY</i></span></div></div>
-   <div class="pack-modal-details">
-    <span class="pack-card-tag">PACK EXCLUSIF FURY PVP</span>
-    <h2 id="redShadowTitle">RED SHADOW</h2>
-    <p class="pack-modal-intro">Un pack complet au style noir et rouge, avec véhicule, tenue et bonus.</p>
-    <h3>CONTENU DU PACK</h3>
-    <ul>
-     <li>Audi RS3 import noir et rouge</li>
-     <li>Tenue Red Shadow complète</li>
-     <li>50 kits de réanimation</li>
-     <li>Plaque personnalisée FURY</li>
-    </ul>
-    <div class="pack-modal-price">PRIX <strong>À DÉFINIR</strong></div>
-    <button class="pack-add-button" id="addRedShadow" type="button">AJOUTER AU PANIER</button>
-   </div>
-  </section>
  </section>
-
- <section class="page fixed-page" data-view="vip">
-  <div class="page-topline"><span>CATÉGORIE 04</span><span>FURY PVP / STORE</span></div>
-  <div class="page-heading"><p class="eyebrow">PRESTIGE & AVANTAGES</p><h1>FORMULES <em>VIP</em></h1><p>Choisis ta formule. Les avantages et les conditions seront précisés avant toute ouverture des achats.</p></div>
-  <div class="vip-grid">
-   <article class="offer-card"><div class="offer-top"><span>FORMULE 01</span><span>✦</span></div><div class="offer-icon">VIP</div><h2>VIP</h2><p>La formule VIP classique de Fury PVP.</p><div class="offer-bottom"><span>AVANTAGES À CONFIRMER</span><b>BIENTÔT</b></div></article>
-   <article class="offer-card gold"><div class="offer-top"><span>FORMULE 02</span><span>♛</span></div><div class="offer-icon">VIP+</div><h2>VIP+</h2><p>La formule VIP supérieure de Fury PVP.</p><div class="offer-bottom"><span>AVANTAGES À CONFIRMER</span><b>BIENTÔT</b></div></article>
+ <section class="view catalog" data-view="vip">
+  <div class="catalog-top"><span>FURY PVP / STORE</span><span>CATÉGORIE 05</span></div>
+  <p class="eyebrow">PRESTIGE & AVANTAGES</p><h2>FORMULES <em>VIP</em></h2>
+  <p class="intro">Les avantages et conditions seront précisés avant l'ouverture des achats.</p>
+  <div class="offer-grid">
+   <article class="offer"><span>FORMULE 01</span><b>VIP</b><small>Formule VIP classique</small><strong>BIENTÔT</strong></article>
+   <article class="offer featured"><span>FORMULE 02</span><b>VIP+</b><small>Formule VIP supérieure</small><strong>BIENTÔT</strong></article>
   </div>
  </section>
-
- <section class="page fixed-page coins-page" data-view="furycoins">
-  <div class="page-topline"><span>CATÉGORIE 05</span><span>FURY PVP / STORE</span></div>
-  <div class="page-heading"><p class="eyebrow">MONNAIE DU SERVEUR</p><h1>LES <em>FURY COINS</em></h1><p>Choisis un format de pack. Les tarifs et les conditions seront ajoutés avant l'ouverture des achats.</p></div>
+ <section class="view catalog" data-view="coin">
+  <div class="catalog-top"><span>FURY PVP / STORE</span><span>CATÉGORIE 06</span></div>
+  <p class="eyebrow">MONNAIE DU SERVEUR</p><h2>FURY <em>COIN</em></h2>
+  <p class="intro">Les tarifs et les conditions seront affichés avant l'ouverture des achats.</p>
   <div class="coin-grid">
-   <article class="coin-card"><div class="coin-symbol">F</div><p>PACK FURY COINS</p><h2>1 000 <small>FC</small></h2><span>FORMAT DÉCOUVERTE</span></article>
-   <article class="coin-card"><div class="coin-symbol">F</div><p>PACK FURY COINS</p><h2>2 500 <small>FC</small></h2><span>FORMAT CLASSIQUE</span></article>
-   <article class="coin-card featured"><div class="coin-symbol">F</div><p>PACK FURY COINS</p><h2>5 000 <small>FC</small></h2><span>FORMAT PLUS</span></article>
-   <article class="coin-card"><div class="coin-symbol">F</div><p>PACK FURY COINS</p><h2>10 000 <small>FC</small></h2><span>GRAND FORMAT</span></article>
+   <article><span>F</span><b>1 000 FC</b><small>FORMAT DÉCOUVERTE</small></article>
+   <article><span>F</span><b>2 500 FC</b><small>FORMAT CLASSIQUE</small></article>
+   <article class="featured"><span>F</span><b>5 000 FC</b><small>FORMAT PLUS</small></article>
+   <article><span>F</span><b>10 000 FC</b><small>GRAND FORMAT</small></article>
   </div>
-  <p class="coin-note">Aucun achat n'est activé pour le moment. Les prix et modalités seront affichés clairement avant l'ouverture de la boutique.</p>
  </section>
 </main>
-<aside class="cart-panel" id="cartPanel" aria-hidden="true">
- <div class="cart-panel-head"><div><span class="eyebrow">FURY PVP / STORE</span><h2>TON PANIER</h2></div><button class="cart-close" id="cartClose" aria-label="Fermer le panier">×</button></div>
- <div class="cart-empty" id="cartContents"><span class="cart-empty-icon">🛒</span><h3>TON PANIER EST VIDE</h3><p>Les articles que tu ajouteras apparaîtront ici.</p></div>
- <div class="creator-code"><label for="creatorCode">CODE CRÉATEUR</label><div class="creator-input-row"><input id="creatorCode" type="text" maxlength="24" placeholder="Entre ton code"><button id="applyCreator">OK</button></div><p id="creatorFeedback">Tu peux saisir ton code ici. Sa validation sera connectée à la boutique.</p></div>
+
+<div class="modal-backdrop" id="modalBackdrop"></div>
+<section class="product-modal" id="redShadowModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modalTitle">
+ <button class="modal-close" id="modalClose" aria-label="Fermer">×</button>
+ <div class="modal-art"><img src="assets/red-shadow.svg" alt="Visuel complet du pack Red Shadow"></div>
+ <div class="modal-copy">
+  <span class="product-tag">PACK EXCLUSIF FURY PVP</span>
+  <h2 id="modalTitle">RED SHADOW</h2>
+  <p>Un pack complet au style noir et rouge.</p>
+  <h3>CONTENU DU PACK</h3>
+  <ul><li>Audi RS3 import</li><li>Tenue Red Shadow complète</li><li>50 kits de réanimation</li><li>Plaque personnalisée FURY</li></ul>
+  <div class="price-line"><span>PRIX</span><b>À DÉFINIR</b></div>
+  <button class="add-button" id="addRedShadow">AJOUTER AU PANIER</button>
+ </div>
+</section>
+
+<aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+ <div class="drawer-head"><div><span>FURY PVP / STORE</span><h2>TON PANIER</h2></div><button id="cartClose" aria-label="Fermer">×</button></div>
+ <div class="cart-body" id="cartBody"><div class="empty-cart"><span>▣</span><b>TON PANIER EST VIDE</b><small>Les articles que tu ajoutes apparaîtront ici.</small></div></div>
+ <div class="drawer-bottom">
+  <div class="creator"><label for="creatorCode">CODE CRÉATEUR</label><div><input id="creatorCode" maxlength="24" placeholder="Entre ton code"><button id="applyCreator">OK</button></div><small id="creatorFeedback">La validation du code sera activée à l'ouverture des achats.</small></div>
+ </div>
 </aside>
-<div class="cart-backdrop" id="cartBackdrop"></div>
-<footer class="site-legal"><a href="conditions.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a></footer>
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<footer><a href="conditions.html">Conditions d'utilisation</a><a href="confidentialite.html">Confidentialité</a></footer>
+
 <script>
-(() => {
- const buttons=[...document.querySelectorAll('[data-page]')];
- const pages=[...document.querySelectorAll('[data-view]')];
- const show=id=>{
-  const page=pages.find(p=>p.dataset.view===id);
-  if(!page)return;
-  pages.forEach(p=>p.classList.toggle('active',p===page));
-  document.querySelectorAll('.site-nav button').forEach(b=>{
-   const on=b.dataset.page===id;b.classList.toggle('active',on);
-   if(on)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current');
-  });
-  page.scrollTop=0;
- };
- buttons.forEach(b=>b.addEventListener('click',e=>{e.preventDefault();show(b.dataset.page)}));
- show('accueil');
+(()=>{
+ const views=[...document.querySelectorAll('[data-view]')];
+ const nav=[...document.querySelectorAll('.nav button')];
+ function showPage(id){views.forEach(v=>v.classList.toggle('active',v.dataset.view===id));nav.forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'instant'});}
+ document.querySelectorAll('[data-page]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();showPage(b.dataset.page)}));
 
- // Panier : ouverture/fermeture du panneau et compteur.
- const panel=document.getElementById('cartPanel');
- const backdrop=document.getElementById('cartBackdrop');
- const toggle=document.getElementById('cartToggle');
- const close=document.getElementById('cartClose');
- const count=document.getElementById('cartCount');
- const openCart=()=>{
-  panel.classList.add('open');backdrop.classList.add('open');
-  panel.setAttribute('aria-hidden','false');toggle.setAttribute('aria-expanded','true');
- };
- const closeCart=()=>{
-  panel.classList.remove('open');backdrop.classList.remove('open');
-  panel.setAttribute('aria-hidden','true');toggle.setAttribute('aria-expanded','false');
- };
- toggle.addEventListener('click',openCart);
- close.addEventListener('click',closeCart);
- backdrop.addEventListener('click',closeCart);
- document.addEventListener('keydown',e=>{if(e.key==='Escape')closeCart()});
+ const modal=document.getElementById('redShadowModal'),mb=document.getElementById('modalBackdrop');
+ const openModal=()=>{modal.classList.add('open');mb.classList.add('open');modal.setAttribute('aria-hidden','false')};
+ const closeModal=()=>{modal.classList.remove('open');mb.classList.remove('open');modal.setAttribute('aria-hidden','true')};
+ document.getElementById('openRedShadow').addEventListener('click',openModal);
+ document.getElementById('modalClose').addEventListener('click',closeModal);
+ mb.addEventListener('click',closeModal);
 
- // Le panier est prêt à recevoir les articles quand les achats seront activés.
- const creatorInput=document.getElementById('creatorCode');
- const creatorFeedback=document.getElementById('creatorFeedback');
- document.getElementById('applyCreator').addEventListener('click',()=>{
-  const code=creatorInput.value.trim();
-  creatorFeedback.textContent=code
-   ? 'Code « '+code+' » saisi. La vérification sera activée à l’ouverture des achats.'
-   : 'Entre un code créateur avant de valider.';
- });
- creatorInput.addEventListener('keydown',e=>{
-  if(e.key==='Enter')document.getElementById('applyCreator').click();
- });
- count.textContent='0';
+ const drawer=document.getElementById('cartDrawer'),db=document.getElementById('drawerBackdrop');
+ const openCart=()=>{drawer.classList.add('open');db.classList.add('open');drawer.setAttribute('aria-hidden','false')};
+ const closeCart=()=>{drawer.classList.remove('open');db.classList.remove('open');drawer.setAttribute('aria-hidden','true')};
+ document.getElementById('cartOpen').addEventListener('click',openCart);
+ document.getElementById('cartClose').addEventListener('click',closeCart);
+ db.addEventListener('click',closeCart);
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'){closeModal();closeCart()}});
 
- // Fiche produit RED SHADOW
- const packModal=document.getElementById('redShadowModal');
- const packBackdrop=document.getElementById('packModalBackdrop');
- const openPack=document.getElementById('openRedShadow');
- const closePack=document.getElementById('closeRedShadow');
- const addPack=document.getElementById('addRedShadow');
- const cartContents=document.getElementById('cartContents');
- const showPack=()=>{packModal.classList.add('open');packBackdrop.classList.add('open');packModal.setAttribute('aria-hidden','false')};
- const hidePack=()=>{packModal.classList.remove('open');packBackdrop.classList.remove('open');packModal.setAttribute('aria-hidden','true')};
- openPack.addEventListener('click',showPack);
- closePack.addEventListener('click',hidePack);
- packBackdrop.addEventListener('click',hidePack);
- addPack.addEventListener('click',()=>{
-  count.textContent='1';
-  cartContents.innerHTML='<div class="cart-added-banner"><span>✓</span><strong>RED SHADOW AJOUTÉ AU PANIER</strong></div><article class="cart-line-item"><span class="cart-line-thumb" role="img" aria-label="Audi RS3 noire"></span><span class="cart-line-copy"><strong>PACK RED SHADOW</strong><small>Audi RS3 · Tenue exclusive · 50 kits · Plaque personnalisée</small><em>Prix à définir</em></span><span class="cart-line-side"><b>× 1</b><button type="button" class="cart-remove-item" id="removeRedShadow">RETIRER</button></span></article>'; const remove=document.getElementById('removeRedShadow'); remove.addEventListener('click',()=>{count.textContent='0';cartContents.innerHTML='<span class="cart-empty-icon">🛒</span><h3>TON PANIER EST VIDE</h3><p>Les articles que tu ajouteras apparaîtront ici.</p>'});
-  hidePack();openCart();
- });
- document.addEventListener('keydown',e=>{if(e.key==='Escape')hidePack()});
+ let qty=0;
+ const count=document.getElementById('cartCount'),body=document.getElementById('cartBody');
+ function renderCart(){
+  count.textContent=qty;
+  if(!qty){body.innerHTML='<div class="empty-cart"><span>▣</span><b>TON PANIER EST VIDE</b><small>Les articles que tu ajoutes apparaîtront ici.</small></div>';return;}
+  body.innerHTML='<div class="added-banner"><span>✓</span><b>RED SHADOW AJOUTÉ AU PANIER</b></div><article class="cart-item"><img src="assets/red-shadow.svg" alt=""><div class="cart-item-copy"><b>PACK RED SHADOW</b><small>Audi RS3 · Tenue · 50 kits · Plaque FURY</small><strong>Prix à définir</strong></div><div class="cart-quantity"><button id="qtyMinus" aria-label="Retirer un pack">−</button><b>'+qty+'</b><button id="qtyPlus" aria-label="Ajouter un pack">+</button></div></article>';
+  document.getElementById('qtyMinus').addEventListener('click',()=>{qty=Math.max(0,qty-1);renderCart()});
+  document.getElementById('qtyPlus').addEventListener('click',()=>{qty++;renderCart()});
+ }
+ document.getElementById('addRedShadow').addEventListener('click',()=>{qty++;renderCart();closeModal();openCart()});
+ const code=document.getElementById('creatorCode'),feedback=document.getElementById('creatorFeedback');
+ document.getElementById('applyCreator').addEventListener('click',()=>{feedback.textContent=code.value.trim()?'Code saisi. Sa vérification sera activée à l’ouverture des achats.':'Entre un code créateur avant de valider.'});
+ code.addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('applyCreator').click()});
+ renderCart();
 })();
 </script>
 </body></html>
