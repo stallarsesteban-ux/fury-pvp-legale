@@ -25,7 +25,8 @@
   </header>
 
 
-  <main>
+  <main class="store-main">
+    <div class="view-panel home-view active-view" data-view="accueil">
     <section class="store-hero" id="accueil">
       <div class="hero-copy">
         <p class="store-eyebrow"><span class="live-dot"></span> UNIVERS FURY PVP · FIVE M</p>
@@ -87,7 +88,9 @@
       </div>
     </section>
 
-    <section class="product-section" id="armes">
+    </div>
+
+    <section class="product-section view-panel scroll-panel" id="armes" data-view="armes">
       <div class="section-heading compact"><div><p class="store-eyebrow">CATÉGORIE 01</p><h2>ARMES <span>& ÉQUIPEMENT</span></h2></div><span class="section-number">01</span></div>
       <div class="product-placeholder">
         <div class="placeholder-symbol">✣</div>
@@ -96,7 +99,7 @@
       </div>
     </section>
 
-    <section class="product-section" id="vehicules">
+    <section class="product-section view-panel scroll-panel" id="vehicules" data-view="vehicules">
       <div class="section-heading compact"><div><p class="store-eyebrow">CATÉGORIE 02</p><h2>VÉHICULES <span>& GARAGE</span></h2></div><span class="section-number">02</span></div>
       <div class="product-placeholder">
         <div class="placeholder-symbol">⌁</div>
@@ -105,7 +108,7 @@
       </div>
     </section>
 
-    <section class="product-section" id="packs">
+    <section class="product-section view-panel scroll-panel" id="packs" data-view="packs">
       <div class="section-heading compact"><div><p class="store-eyebrow">CATÉGORIE 03</p><h2>PACKS <span>FURY</span></h2></div><span class="section-number">03</span></div>
       <div class="product-placeholder">
         <div class="placeholder-symbol">✦</div>
@@ -114,7 +117,7 @@
       </div>
     </section>
 
-    <section class="product-section" id="vip">
+    <section class="product-section view-panel fixed-panel" id="vip" data-view="vip">
       <div class="section-heading compact"><div><p class="store-eyebrow">CATÉGORIE 04</p><h2>FORMULES <span>VIP</span></h2></div><span class="section-number">04</span></div>
       <div class="vip-grid">
         <article class="vip-card"><div class="vip-emblem">✦</div><p class="store-eyebrow">FORMULE 01</p><h3>VIP</h3><p>La formule VIP Fury PVP. Les avantages et le tarif seront précisés avant sa mise en vente.</p><span class="coming-label">BIENTÔT DISPONIBLE</span></article>
@@ -122,7 +125,7 @@
       </div>
     </section>
 
-    <section class="product-section coins-section" id="furycoins">
+    <section class="product-section coins-section view-panel fixed-panel" id="furycoins" data-view="furycoins">
       <div class="section-heading compact"><div><p class="store-eyebrow">CATÉGORIE 05</p><h2>LES <span>FURYCOIN</span></h2></div><span class="section-number">05</span></div>
       <div class="coins-panel">
         <div class="coin-visual"><span>F</span><small>FURY COIN</small></div>
@@ -130,9 +133,7 @@
       </div>
     </section>
 
-    <section class="bottom-cta">
-      <p class="store-eyebrow">FURY PVP · OFFICIAL</p><h2>PRÊT À ENTRER<br><span>DANS L'ARÈNE ?</span></h2><p>La boutique est en préparation. Reviens bientôt pour découvrir le catalogue officiel.</p><a class="primary-button" href="#accueil">Retour en haut ↑</a>
-    </section>
+
   </main>
 
   <footer class="store-footer">
@@ -143,32 +144,24 @@
   </footer>
   <script>
     (() => {
-      const nav = document.querySelector('.site-nav');
-      if (!nav) return;
-      const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
-      const sections = links.map(link => document.getElementById(link.getAttribute('href').slice(1))).filter(Boolean);
-      const setActive = id => {
-        links.forEach(link => {
+      const navLinks = [...document.querySelectorAll('.site-nav a[href^="#"]')];
+      const panels = [...document.querySelectorAll('.view-panel')];
+      const showView = id => {
+        const target = panels.find(panel => panel.dataset.view === id);
+        if (!target) return;
+        panels.forEach(panel => panel.classList.toggle('active-view', panel === target));
+        navLinks.forEach(link => {
           const active = link.getAttribute('href') === '#' + id;
           link.classList.toggle('active', active);
-          if (active) link.setAttribute('aria-current', 'page');
-          else link.removeAttribute('aria-current');
+          if (active) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
         });
+        target.scrollTop = 0;
       };
-      links.forEach(link => link.addEventListener('click', () => setActive(link.getAttribute('href').slice(1))));
-      let ticking = false;
-      const update = () => {
-        const marker = window.scrollY + (document.querySelector('.site-header')?.offsetHeight || 80) + 130;
-        let current = sections[0]?.id || 'accueil';
-        sections.forEach(section => { if (section.offsetTop <= marker) current = section.id; });
-        setActive(current);
-        ticking = false;
-      };
-      window.addEventListener('scroll', () => {
-        if (!ticking) { window.requestAnimationFrame(update); ticking = true; }
-      }, { passive: true });
-      window.addEventListener('resize', update);
-      update();
+      document.querySelectorAll('a[href^="#"]').forEach(link => {
+        const id = link.getAttribute('href').slice(1);
+        if (['accueil','armes','vehicules','packs','vip','furycoins'].includes(id)) link.addEventListener('click', event => { event.preventDefault(); showView(id); });
+      });
+      showView('accueil');
     })();
   </script>
 </body>
