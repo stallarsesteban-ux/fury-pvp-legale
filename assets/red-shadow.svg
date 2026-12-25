@@ -1,50 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900">
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#10070b"/><stop offset=".52" stop-color="#250710"/><stop offset="1" stop-color="#050609"/></linearGradient>
- <radialGradient id="red"><stop stop-color="#ef233c" stop-opacity=".6"/><stop offset="1" stop-color="#ef233c" stop-opacity="0"/></radialGradient>
- <linearGradient id="metal" x2="0" y2="1"><stop stop-color="#44404a"/><stop offset=".45" stop-color="#17171d"/><stop offset="1" stop-color="#050507"/></linearGradient>
- <linearGradient id="cloth" x2="1" y2="1"><stop stop-color="#34313a"/><stop offset=".5" stop-color="#111116"/><stop offset="1" stop-color="#050507"/></linearGradient>
- <filter id="shadow"><feGaussianBlur stdDeviation="22"/></filter>
-</defs>
-<rect width="1600" height="900" fill="url(#bg)"/>
-<ellipse cx="360" cy="600" rx="430" ry="260" fill="url(#red)"/>
-<ellipse cx="1240" cy="450" rx="360" ry="260" fill="url(#red)"/>
-<path d="M0 560L130 440 250 510 380 350 500 500 650 390 790 510 930 390 1080 500 1220 340 1380 500 1510 390 1600 460V900H0Z" fill="#09090d"/>
-<g fill="#171017" stroke="#51111e" stroke-width="3" opacity=".9">
- <path d="M720 560V300h105v-85h95v345z"/><path d="M900 560V170h100v-70h105v460z"/><path d="M1100 560V300h95v-90h110v350z"/><path d="M1330 560V380h110v-70h100v250z"/>
-</g>
-<g fill="#fa324c" opacity=".7"><path d="M920 165h75v8h-75zm210 125h95v7h-95zm190 75h80v7h-80z"/></g>
-<path d="M0 690Q800 640 1600 690V900H0Z" fill="#050508"/>
-<path d="M0 720Q800 680 1600 720" fill="none" stroke="#e51c39" stroke-width="5" opacity=".7"/>
-<ellipse cx="450" cy="775" rx="360" ry="65" fill="#e51c39" opacity=".22" filter="url(#shadow)"/>
-<!-- sports car -->
-<g transform="translate(70 520)">
- <path d="M25 185L75 117Q125 92 230 82L325 20Q395 -2 500 28L605 99 700 128Q745 148 755 195L735 230H20Z" fill="#050609" stroke="#5b1826" stroke-width="8"/>
- <path d="M250 85L340 30Q410 9 492 37L572 103Z" fill="url(#metal)" stroke="#33131c" stroke-width="7"/>
- <path d="M355 32L340 92M495 38L520 103" stroke="#08080b" stroke-width="8"/>
- <path d="M35 175Q220 145 390 163Q565 177 740 168" fill="none" stroke="#f02a45" stroke-width="7"/>
- <path d="M35 185L135 184M630 180L738 176" stroke="#ff344f" stroke-width="14" stroke-linecap="round"/>
- <circle cx="170" cy="220" r="54" fill="#030305" stroke="#45414a" stroke-width="13"/><circle cx="170" cy="220" r="19" fill="#77717a"/>
- <circle cx="610" cy="220" r="54" fill="#030305" stroke="#45414a" stroke-width="13"/><circle cx="610" cy="220" r="19" fill="#77717a"/>
-</g>
-<!-- outfit display -->
-<g transform="translate(900 230)">
- <path d="M145 65Q185 28 225 65L260 92 310 125 278 205 252 190 268 400H95L112 190 85 205 55 125 110 92Z" fill="url(#cloth)" stroke="#a51a30" stroke-width="7"/>
- <path d="M145 65Q185 120 225 65L215 35Q185 8 155 35Z" fill="#08080b" stroke="#5b1b29" stroke-width="6"/>
- <path d="M150 90L185 125 220 90" fill="none" stroke="#e62a43" stroke-width="5"/>
- <path d="M185 125V270" stroke="#4b1822" stroke-width="4"/>
- <path d="M95 400L80 485H170L185 400 200 485H290L268 400" fill="#101015" stroke="#a51a30" stroke-width="6"/>
- <text x="185" y="220" fill="#f3e9ec" font-family="Arial,sans-serif" font-size="28" font-weight="900" text-anchor="middle" letter-spacing="4">RS</text>
-</g>
-<!-- med kits and bonus case -->
-<g transform="translate(1260 540)">
- <rect x="0" y="45" width="245" height="165" rx="14" fill="#111217" stroke="#a51a30" stroke-width="7"/>
- <rect x="78" y="15" width="90" height="38" rx="8" fill="#202027" stroke="#a51a30" stroke-width="6"/>
- <rect x="96" y="85" width="55" height="82" rx="5" fill="#e9e7e8"/>
- <path d="M123 99V153M105 126H141" stroke="#e51d3a" stroke-width="12"/>
- <rect x="25" y="75" width="40" height="110" rx="5" fill="#26242b"/>
- <rect x="180" y="75" width="40" height="110" rx="5" fill="#26242b"/>
- <text x="122" y="240" fill="#f1e8eb" font-family="Arial,sans-serif" font-size="20" font-weight="900" text-anchor="middle" letter-spacing="3">FURY KIT</text>
-</g>
-<g opacity=".8" fill="#f32845"><circle cx="760" cy="180" r="5"/><circle cx="820" cy="240" r="3"/><circle cx="690" cy="300" r="4"/><circle cx="1150" cy="180" r="4"/><circle cx="1450" cy="270" r="4"/></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900"><defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07080d"/><stop offset=".5" stop-color="#310814"/><stop offset="1" stop-color="#050509"/></linearGradient>
+<linearGradient id="car" x2="0" y2="1"><stop stop-color="#55515d"/><stop offset=".4" stop-color="#17171f"/><stop offset="1" stop-color="#05060a"/></linearGradient>
+<linearGradient id="glass" x2="0" y2="1"><stop stop-color="#77808e"/><stop offset="1" stop-color="#090b12"/></linearGradient>
+<radialGradient id="red"><stop stop-color="#f21e40" stop-opacity=".7"/><stop offset="1" stop-color="#f21e40" stop-opacity="0"/></radialGradient>
+<filter id="blur"><feGaussianBlur stdDeviation="25"/></filter></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><ellipse cx="350" cy="500" rx="480" ry="360" fill="url(#red)"/><ellipse cx="1300" cy="400" rx="430" ry="340" fill="url(#red)"/>
+<g fill="#0b0b10" stroke="#50101e" stroke-width="3"><path d="M0 540V250h120V170h120v370zM250 540V330h100V150h130v390zM520 540V240h120V90h130v450zM800 540V180h130V70h130v470zM1080 540V300h120V150h140v390zM1370 540V240h100V120h130v420z"/></g>
+<g fill="#fa3150" opacity=".65"><path d="M35 300h65v8H35zm280-110h75v8h-75zm300-80h75v8h-75zm300-20h90v8h-90zm300 100h90v8h-90z"/></g>
+<path d="M0 600Q800 550 1600 600V900H0Z" fill="#06060a"/><path d="M0 655Q800 610 1600 655" stroke="#ed1c3b" stroke-width="5" fill="none"/>
+<!-- sport hatchback -->
+<g transform="translate(35 470)"><ellipse cx="440" cy="305" rx="460" ry="55" fill="#f01d3c" opacity=".35" filter="url(#blur)"/>
+<path d="M20 220L75 145Q130 110 250 105L365 38Q435 12 555 38L685 120Q790 128 865 190L900 250L875 292H20L0 255Z" fill="url(#car)" stroke="#665b67" stroke-width="8"/>
+<path d="M285 108L380 48Q455 20 540 50L650 125Z" fill="url(#glass)" stroke="#77717d" stroke-width="6"/><path d="M470 45L465 125M548 54L590 130" stroke="#08090d" stroke-width="10"/>
+<path d="M35 207L180 188M690 190L858 208" stroke="#ff304e" stroke-width="13" stroke-linecap="round"/>
+<path d="M60 270Q440 300 840 260" fill="none" stroke="#030307" stroke-width="14"/>
+<g fill="#030407" stroke="#4b4650" stroke-width="14"><circle cx="220" cy="270" r="67"/><circle cx="700" cy="270" r="67"/></g><g fill="#171820" stroke="#8a828e" stroke-width="7"><circle cx="220" cy="270" r="30"/><circle cx="700" cy="270" r="30"/></g><text x="450" y="245" fill="#eee" font-family="Arial" font-size="25" text-anchor="middle">RS3</text></g>
+<!-- outfit -->
+<g transform="translate(1080 210)"><path d="M100 60L175 25 245 55 320 25 400 65 450 170 390 205 360 155 350 420 125 420 115 155 75 205 15 170Z" fill="#17171e" stroke="#78717d" stroke-width="7"/><path d="M175 28L210 115 245 55 280 118 320 27M210 115V410M280 118V410" fill="none" stroke="#d51a38" stroke-width="9"/><path d="M130 220H345" stroke="#ed2947" stroke-width="8"/><path d="M75 170L15 390 105 420 145 205M390 170L450 390 360 420 325 205" fill="#111118" stroke="#5e5963" stroke-width="7"/><rect x="195" y="185" width="100" height="55" fill="#9e1028"/><text x="245" y="222" fill="#fff" font-family="Arial" font-size="20" text-anchor="middle">RS</text></g>
+<!-- first aid cases -->
+<g transform="translate(1130 710)"><g><rect width="145" height="105" rx="12" fill="#e7e5e5" stroke="#aaa5aa" stroke-width="6"/><path d="M50 0V-17Q50 -32 75 -32Q100 -32 100 0" fill="none" stroke="#aaa5aa" stroke-width="12"/><path d="M72 25V80M45 52H99" stroke="#d51b39" stroke-width="17" stroke-linecap="round"/></g><g transform="translate(175)"><rect width="145" height="105" rx="12" fill="#e7e5e5" stroke="#aaa5aa" stroke-width="6"/><path d="M50 0V-17Q50 -32 75 -32Q100 -32 100 0" fill="none" stroke="#aaa5aa" stroke-width="12"/><path d="M72 25V80M45 52H99" stroke="#d51b39" stroke-width="17" stroke-linecap="round"/></g></g>
+<rect x="35" y="35" width="1530" height="830" fill="none" stroke="#f02a48" stroke-opacity=".45" stroke-width="3"/>
+<text x="70" y="105" fill="#f52a48" font-family="Arial" font-size="24" font-weight="bold" letter-spacing="8">FURY PVP / EXCLUSIVE DROP</text><text x="1530" y="835" fill="#eee" font-family="Arial" font-size="22" text-anchor="end" letter-spacing="6">RED SHADOW</text></svg>
